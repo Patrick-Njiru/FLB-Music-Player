@@ -32,7 +32,7 @@
     "glob": "7.1.7",
     "is-online": "^9.0.1",
     "json5": "2.2.0",
-    "lodash": "4.17.21",
+    "lodash": "4.17.23",
     "music-metadata": "7.11.4",
     "node-downloader-helper": "1.0.18",
     "node-id3": "0.2.3",
