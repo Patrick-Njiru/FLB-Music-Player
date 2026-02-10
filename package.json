@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "animate.css": "4.1.1",
-    "axios": "0.21.1",
+    "axios": "1.13.5",
     "color-thief-browser": "2.0.2",
     "core-js": "3.15.2",
     "css-color-converter": "2.0.0",
@@ -28,7 +28,7 @@
     "electron": "^13.5.1",
     "electron-updater": "4.3.9",
     "g-i-s": "^2.1.6",
-    "genius-lyrics-api": "3.0.6",
+    "genius-lyrics-api": "3.2.1",
     "glob": "7.1.7",
     "is-online": "^9.0.1",
     "json5": "2.2.0",
