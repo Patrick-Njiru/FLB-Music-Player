@@ -33,7 +33,7 @@
     "is-online": "^9.0.1",
     "json5": "2.2.0",
     "lodash": "4.17.21",
-    "music-metadata": "7.11.4",
+    "music-metadata": "11.12.3",
     "node-downloader-helper": "1.0.18",
     "node-id3": "0.2.3",
     "node-vibrant": "3.2.1-alpha.1",
